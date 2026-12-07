@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.17",
-  "url": "straznik-18.apk",
-  "sizeBytes": 54080191,
-  "sha256": "075e6b645f9832009fa37687d954da08d8aaca477717fb39420ded8b01ea4e92",
-  "releaseNotes": "Zdalna blokada karna z panelu: rodzic blokuje/odblokowuje telefon dziecka. Pelnoekranowa nakladka (wymaga zgody na wyswietlanie nad aplikacjami), zdjecie PIN-em rodzica lub zdalnie z panelu."
+  "versionCode": 19,
+  "versionName": "1.18",
+  "url": "straznik-19.apk",
+  "sizeBytes": 54080195,
+  "sha256": "79c20b90b0d963c7b9ca66d0c4c3c1fc7042bf6e51325baf33324c35c7f653ad",
+  "releaseNotes": "- Wejscie do aplikacji tylko po PIN rodzica - Podglad polaczen (WiFi/komorka/Bluetooth) w panelu rodzica - Drobne poprawki"
 }
