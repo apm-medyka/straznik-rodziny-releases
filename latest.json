@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "url": "straznik-12.apk",
-  "sizeBytes": 54046572,
-  "sha256": "dca3164ea4fca0492a313cacbeb448bc3380489317c86e3153b4b5345247091a",
-  "releaseNotes": "Widget planu: godziny jako zakres od-do (2 linie), skrocona nazwa sali (bez dlugiego opisu), wiecej miejsca na przedmiot."
+  "versionCode": 13,
+  "versionName": "1.12",
+  "url": "straznik-13.apk",
+  "sizeBytes": 54062996,
+  "sha256": "df04ffd2821bafd859e2665360d72d79d2b44183870a19dc828c07f20b8a6335",
+  "releaseNotes": "Widget planu: dotkniecie lekcji otwiera okienko ze szczegolami (pelna nazwa, godziny od-do, pelna sala, nauczyciel, dzien, status)."
 }
