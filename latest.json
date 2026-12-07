@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "url": "straznik-13.apk",
-  "sizeBytes": 54062996,
-  "sha256": "df04ffd2821bafd859e2665360d72d79d2b44183870a19dc828c07f20b8a6335",
-  "releaseNotes": "Widget planu: dotkniecie lekcji otwiera okienko ze szczegolami (pelna nazwa, godziny od-do, pelna sala, nauczyciel, dzien, status)."
+  "versionCode": 14,
+  "versionName": "1.13",
+  "url": "straznik-14.apk",
+  "sizeBytes": 54063084,
+  "sha256": "2bab5c1a804159af35382832462d05ccbbdeae048b3cfeccf89e13d2ee4ef329",
+  "releaseNotes": "Widget Oceny/zadania: dotkniecie pozycji otwiera szczegoly (pelna tresc zadania, data oceny, termin). Widget planu: naglowek pokazuje dzien tygodnia i date."
 }
