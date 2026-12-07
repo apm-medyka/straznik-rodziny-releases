@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "url": "straznik-6.apk",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "url": "straznik-7.apk",
   "sizeBytes": 54019196,
-  "sha256": "78ce4dbc9c6b1873b75db6d10f0d042e1e1286bdf8a862ffbce3abf381c70724",
-  "releaseNotes": "- Autostart monitorowania po restarcie telefonu i po aktualizacji (BootReceiver)"
+  "sha256": "68d557abd3f96107a1dc7fc4db459a3b669353c1a8a096a5a65df7fc0966c8af",
+  "releaseNotes": "- Prawdziwy GPS (wyzsza dokladnosc lokalizacji) + zapis marginesu bledu; brak falszywych wejsc/wyjsc ze stref przy slabym sygnale"
 }
