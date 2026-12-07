@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "url": "straznik-4.apk",
-  "sizeBytes": 54072654,
-  "sha256": "49eb68936c8e02b41e6843f43c7224bfb59c8399d87c74eaf5f0990bd4e79db9",
-  "releaseNotes": "• Mniejsze zużycie baterii\n• Kreator niezawodności w tle (bateria)\n• Automatyczne aktualizacje aplikacji"
+  "versionCode": 5,
+  "versionName": "1.4",
+  "url": "straznik-5.apk",
+  "sizeBytes": 54019088,
+  "sha256": "3e283c7feca2087c487d38eaa80aa33e556947eaee9f39330d8327fc6de9ff87",
+  "releaseNotes": "- Auto-aktualizacja: opcja Pomin te wersje w oknie aktualizatora"
 }
