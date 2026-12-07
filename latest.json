@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "url": "straznik-5.apk",
-  "sizeBytes": 54019088,
-  "sha256": "3e283c7feca2087c487d38eaa80aa33e556947eaee9f39330d8327fc6de9ff87",
-  "releaseNotes": "- Auto-aktualizacja: opcja Pomin te wersje w oknie aktualizatora"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "url": "straznik-6.apk",
+  "sizeBytes": 54019196,
+  "sha256": "78ce4dbc9c6b1873b75db6d10f0d042e1e1286bdf8a862ffbce3abf381c70724",
+  "releaseNotes": "- Autostart monitorowania po restarcie telefonu i po aktualizacji (BootReceiver)"
 }
