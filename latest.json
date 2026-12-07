@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.16",
-  "url": "straznik-17.apk",
-  "sizeBytes": 54080163,
-  "sha256": "ecf630fd2e48820dfba7953cbf981b1ae1867387fb80848abba23fb7ee4df86c",
-  "releaseNotes": "Push do rodzica: apka przy SOS i wejsciu/wyjsciu ze strefy wyzwala powiadomienie przez Cloudflare Worker (FCM). Wymaga ustawienia sekretow Workera - patrz docs/PUSH_SETUP.md."
+  "versionCode": 18,
+  "versionName": "1.17",
+  "url": "straznik-18.apk",
+  "sizeBytes": 54080191,
+  "sha256": "075e6b645f9832009fa37687d954da08d8aaca477717fb39420ded8b01ea4e92",
+  "releaseNotes": "Zdalna blokada karna z panelu: rodzic blokuje/odblokowuje telefon dziecka. Pelnoekranowa nakladka (wymaga zgody na wyswietlanie nad aplikacjami), zdjecie PIN-em rodzica lub zdalnie z panelu."
 }
