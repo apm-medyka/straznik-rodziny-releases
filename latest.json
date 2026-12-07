@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
-  "url": "straznik-14.apk",
-  "sizeBytes": 54063084,
-  "sha256": "2bab5c1a804159af35382832462d05ccbbdeae048b3cfeccf89e13d2ee4ef329",
-  "releaseNotes": "Widget Oceny/zadania: dotkniecie pozycji otwiera szczegoly (pelna tresc zadania, data oceny, termin). Widget planu: naglowek pokazuje dzien tygodnia i date."
+  "versionCode": 15,
+  "versionName": "1.14",
+  "url": "straznik-15.apk",
+  "sizeBytes": 54079620,
+  "sha256": "aa461db37a17267b217cb9e7a647ab36dd5e5e9d95172334910cddfc02337dec",
+  "releaseNotes": "Bezpieczenstwo (etap 1, addytywny): telefon zapisuje powiazanie dziecko-urzadzenie (deviceUid + urzadzenia/uid), dodane App Check (jeszcze nieegzekwowane). Przygotowanie pod twarde reguly Firestore."
 }
