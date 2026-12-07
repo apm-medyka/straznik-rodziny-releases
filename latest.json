@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.15",
-  "url": "straznik-16.apk",
+  "versionCode": 17,
+  "versionName": "1.16",
+  "url": "straznik-17.apk",
   "sizeBytes": 54080163,
-  "sha256": "0867d4cb98d63fe5e9f2eb9af9456739108cd458829383b1333baa35860f9dea",
-  "releaseNotes": "Utwardzenie: allowBackup=false + reguly ekstrakcji (cookie Librusa/childId nie trafia do backupu). Panel: usuniety reseed danych testowych do prawdziwej bazy i publiczny przycisk tworzenia admina."
+  "sha256": "ecf630fd2e48820dfba7953cbf981b1ae1867387fb80848abba23fb7ee4df86c",
+  "releaseNotes": "Push do rodzica: apka przy SOS i wejsciu/wyjsciu ze strefy wyzwala powiadomienie przez Cloudflare Worker (FCM). Wymaga ustawienia sekretow Workera - patrz docs/PUSH_SETUP.md."
 }
