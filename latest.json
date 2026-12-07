@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
-  "url": "straznik-15.apk",
-  "sizeBytes": 54079620,
-  "sha256": "aa461db37a17267b217cb9e7a647ab36dd5e5e9d95172334910cddfc02337dec",
-  "releaseNotes": "Bezpieczenstwo (etap 1, addytywny): telefon zapisuje powiazanie dziecko-urzadzenie (deviceUid + urzadzenia/uid), dodane App Check (jeszcze nieegzekwowane). Przygotowanie pod twarde reguly Firestore."
+  "versionCode": 16,
+  "versionName": "1.15",
+  "url": "straznik-16.apk",
+  "sizeBytes": 54080163,
+  "sha256": "0867d4cb98d63fe5e9f2eb9af9456739108cd458829383b1333baa35860f9dea",
+  "releaseNotes": "Utwardzenie: allowBackup=false + reguly ekstrakcji (cookie Librusa/childId nie trafia do backupu). Panel: usuniety reseed danych testowych do prawdziwej bazy i publiczny przycisk tworzenia admina."
 }
