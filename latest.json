@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "url": "straznik-9.apk",
-  "sizeBytes": 54046436,
-  "sha256": "618480bb93dece6523de4fc94b29a1a941945d2b1d32dc065e2866bf164f9662",
-  "releaseNotes": "- Ustawienia (Librus, tryb GPS, wylaczenie monitorowania) chronione PIN-em rodzica"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "url": "straznik-10.apk",
+  "sizeBytes": 54046476,
+  "sha256": "fe2b2158184213726eba7922518b9f0788ce5cc43dd0214bb42f709283c6e08a",
+  "releaseNotes": "- Widgety Librus dopiete do realnego API (plan/oceny/zadania), naprawione dodawanie widgetu na ekran glowny"
 }
