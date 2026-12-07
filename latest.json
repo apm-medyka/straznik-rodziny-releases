@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "url": "straznik-10.apk",
-  "sizeBytes": 54046476,
-  "sha256": "fe2b2158184213726eba7922518b9f0788ce5cc43dd0214bb42f709283c6e08a",
-  "releaseNotes": "- Widgety Librus dopiete do realnego API (plan/oceny/zadania), naprawione dodawanie widgetu na ekran glowny"
+  "versionCode": 11,
+  "versionName": "1.10",
+  "url": "straznik-11.apk",
+  "sizeBytes": 54046520,
+  "sha256": "88bd6146af887b4a915fa5ee8eb44fdfca130f92d106f0bb1c7bc7bf0d65b62b",
+  "releaseNotes": "Poprawka: widgety Librusa mozna juz dodac do ekranu (naprawiony blad inflacji RemoteViews). Autostart monitorowania po restarcie. Dokladny GPS 60s."
 }
