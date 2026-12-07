@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "url": "straznik-8.apk",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "url": "straznik-9.apk",
   "sizeBytes": 54046436,
-  "sha256": "1dd8fa0b80eb461c84c8848b74ec906118d098197fef18d50c59ae14b083596b",
-  "releaseNotes": "- Widgety Librus: plan lekcji (biezaca lekcja + nawigacja dni) oraz oceny i zadania; logowanie kontem rodzica; przelacznik trybu GPS w ustawieniach"
+  "sha256": "618480bb93dece6523de4fc94b29a1a941945d2b1d32dc065e2866bf164f9662",
+  "releaseNotes": "- Ustawienia (Librus, tryb GPS, wylaczenie monitorowania) chronione PIN-em rodzica"
 }
