@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
-  "url": "straznik-19.apk",
+  "versionCode": 20,
+  "versionName": "1.19",
+  "url": "straznik-20.apk",
   "sizeBytes": 54080195,
-  "sha256": "79c20b90b0d963c7b9ca66d0c4c3c1fc7042bf6e51325baf33324c35c7f653ad",
-  "releaseNotes": "- Wejscie do aplikacji tylko po PIN rodzica - Podglad polaczen (WiFi/komorka/Bluetooth) w panelu rodzica - Drobne poprawki"
+  "sha256": "2b995b0ea99d86f09d6ec680796c61e3eda21079eded4eba07052b8f8b6a5871",
+  "releaseNotes": "Optymalizacja baterii: adaptacyjny GPS - pelna czestotliwosc w ruchu, rzadziej w bezruchu, nocy i przy niskiej baterii. Realne odczyty bez zmian."
 }
