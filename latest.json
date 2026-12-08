@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "1.19",
-  "url": "straznik-20.apk",
-  "sizeBytes": 54080195,
-  "sha256": "2b995b0ea99d86f09d6ec680796c61e3eda21079eded4eba07052b8f8b6a5871",
-  "releaseNotes": "Optymalizacja baterii: adaptacyjny GPS - pelna czestotliwosc w ruchu, rzadziej w bezruchu, nocy i przy niskiej baterii. Realne odczyty bez zmian."
+  "versionCode": 21,
+  "versionName": "1.20",
+  "url": "straznik-21.apk",
+  "sizeBytes": 54096579,
+  "sha256": "25fbcfeb763d029a63927601b7661b2b37854002b18506944dc8a8b9d7d396bf",
+  "releaseNotes": "Widget planu: lekcja trwajaca podswietla sie co do minuty, a po ostatniej lekcji widget sam pokazuje nastepny dzien szkolny (rano wraca na dzis)."
 }
