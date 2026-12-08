@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "1.20",
-  "url": "straznik-21.apk",
-  "sizeBytes": 54096579,
-  "sha256": "25fbcfeb763d029a63927601b7661b2b37854002b18506944dc8a8b9d7d396bf",
-  "releaseNotes": "Widget planu: lekcja trwajaca podswietla sie co do minuty, a po ostatniej lekcji widget sam pokazuje nastepny dzien szkolny (rano wraca na dzis)."
+  "versionCode": 22,
+  "versionName": "1.21",
+  "url": "straznik-22.apk",
+  "sizeBytes": 54096611,
+  "sha256": "541fb1db141faae38fa5800933608c43668707b71b0b62b98ca05e6b6d620f1b",
+  "releaseNotes": "Straznik niezawodnosci: gdy telefon (np. Samsung) zamrozi lub ubije monitorowanie, apka sama je wznawia (alarm allow-while-idle + restart po zdjeciu z ostatnich). Nadal wlacz 'nieusypiane aplikacje' na telefonie."
 }
