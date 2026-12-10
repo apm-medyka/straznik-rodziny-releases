@@ -1,8 +1,8 @@
-{
-  "versionCode": 22,
-  "versionName": "1.21",
-  "url": "straznik-22.apk",
-  "sizeBytes": 54096611,
-  "sha256": "541fb1db141faae38fa5800933608c43668707b71b0b62b98ca05e6b6d620f1b",
-  "releaseNotes": "Straznik niezawodnosci: gdy telefon (np. Samsung) zamrozi lub ubije monitorowanie, apka sama je wznawia (alarm allow-while-idle + restart po zdjeciu z ostatnich). Nadal wlacz 'nieusypiane aplikacje' na telefonie."
+﻿{
+    "versionCode":  23,
+    "versionName":  "1.22",
+    "url":  "straznik-23.apk",
+    "sizeBytes":  54096611,
+    "sha256":  "63ab5231c494f42989478b6680228b6d952da43d3f43e5707f9b5b9fb00d4fd0",
+    "releaseNotes":  "- Kreator niezawodnosci: nowy krok Dane w tle (meldunki poza WiFi). Wykrywa Oszczedzanie danych i prowadzi do ustawien danych aplikacji, zeby pozycja dochodzila takze na internecie komorkowym, nie tylko po WiFi. - Drobne poprawki."
 }
